@@ -9,16 +9,22 @@ int main()
     system("hostname");
 
     cout << "\n===== IP CONFIGURATION =====\n";
-    system("ipconfig");
+    system("ip addr");
 
-    cout << "\n===== COMPLETE IP CONFIGURATION =====\n";
-    system("ipconfig /all");
+    cout << "\n===== ROUTING TABLE / DEFAULT GATEWAY =====\n";
+    system("ip route");
 
-    cout << "\n===== DISPLAY DNS CACHE =====\n";
-    system("ipconfig /displaydns");
+    cout << "\n===== PHYSICAL (MAC) ADDRESS =====\n";
+    system("ip link");
 
-    cout << "\n===== CLEAR DNS CACHE =====\n";
-    system("ipconfig /flushdns");
+    cout << "\n===== SUBNET MASK =====\n";
+    system("ip -4 addr");
+
+    cout << "\n===== DNS CONFIGURATION =====\n";
+    system("cat /etc/resolv.conf");
+
+    cout << "\n===== DNS CACHE INFORMATION =====\n";
+    system("resolvectl statistics");
 
     return 0;
 }

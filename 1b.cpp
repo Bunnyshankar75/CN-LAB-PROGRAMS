@@ -1,39 +1,29 @@
 
-#include <iostream>
-#include <cstdlib>
+#include <bits/stdc++.h>
 using namespace std;
 
 int main()
 {
-    cout << "\n===== ACTIVE CONNECTIONS =====\n";
-    system("netstat");
+    cout << "\n--- TCP CONNECTIONS ---\n";
+    system("netstat -at");
 
-    cout << "\n===== ALL CONNECTIONS AND LISTENING PORTS =====\n";
-    system("netstat -a");
+    cout << "\n--- LISTENING PORTS ---\n";
+    system("netstat -tuln");
 
-    cout << "\n===== NUMERICAL CONNECTION DETAILS =====\n";
-    system("netstat -n");
-
-    cout << "\n===== PROCESS ID =====\n";
-    system("netstat -o");
-
-    cout << "\n===== ETHERNET STATISTICS =====\n";
+    cout << "\n--- ETHERNET STATISTICS ---\n";
     system("netstat -e");
 
-    cout << "\n===== IP ROUTING TABLE =====\n";
+    cout << "\n--- IP ROUTING TABLE ---\n";
     system("netstat -r");
 
-    cout << "\n===== IPV4 STATISTICS =====\n";
-    system("netstat -s -p ip");
+    cout << "\n--- IP STATISTICS ---\n";
+    system("netstat -s");
 
-    cout << "\n===== TCP STATISTICS =====\n";
-    system("netstat -s -p tcp");
+    cout << "\n--- TCP STATISTICS ---\n";
+    system("netstat -st");
 
-    cout << "\n===== UDP STATISTICS =====\n";
-    system("netstat -s -p udp");
-
-    cout << "\n===== IPV6 STATISTICS =====\n";
-    system("netstat -s -p ipv6");
+    cout << "\n--- NETWORK INTERFACE STATISTICS ---\n";
+    system("netstat -i");
 
     return 0;
 }
